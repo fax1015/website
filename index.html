@@ -3,262 +3,242 @@
 
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="description" content="Fax — electronic music producer, visual artist, and programmer. Explore discography, sample packs, latest album, and links." />
+  <meta name="theme-color" content="#0a0a0a" />
   <title>Fax</title>
-  <link rel="stylesheet" href="style.css">
 
-  <link rel="icon" type="image/png" href="https://i.ibb.co/48wRphy/white-variant-00000.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap"
-    rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
 
-  <style>
-    #loading-screen {
-      position: fixed;
-      top: 0;
-      bottom: 0;
-      left: 0;
-      right: 0;
-      width: auto;
-      height: auto;
-      background: rgb(39, 39, 39);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      z-index: 99999;
-      transition: 0.3s ease;
-    }
-  </style>
-  <script type="module">
-    import "https://cdn.jsdelivr.net/npm/ldrs/dist/auto/grid.js";
-  </script>
+  <link rel="preload" as="image" href="assets/bg-mobile.webp" media="(max-width: 768px)" fetchpriority="high" />
+  <link rel="preload" as="image" href="assets/bg-layer-1.webp" media="(min-width: 769px)" fetchpriority="high" />
+  <link rel="preload" as="image" href="assets/bg-layer-2.webp" media="(min-width: 769px)" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@200..700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
-
-  <div class="parallax">
-    <div class="layer layer-1">
-    </div>
-    <div class="layer layer-2">
-      <img src="assets/Untitled700_Restored_20250504141425.webp" class="layer-2-1" alt="machine">
-      <img src="assets/Untitled700_Restored_20250504141328.webp" class="layer-2-2" alt="ground">
-    </div>
-    <div class="layer layer-3"></div>
-  </div>
-
-  <div id="loading-screen">
-    <l-grid size="70" speed="1" color="white"></l-grid>
-  </div>
-
-  <div id="cursor"></div>
-  <div class="section-left">
-    <div class="bio blur-box">
-      <div class="bio-img">
-        <img src="https://i.ibb.co/48wRphy/white-variant-00000.png" alt="Fax Logo">
-      </div>
-      <div class="bio-text">
-        <p class="header-text">
-          I'm Fax and I've been making primarily electronic music for the past 6-7 years
-          and also make visual art sometimes :) I also dabble in programming (just a little)
-        </p>
-      </div>
-    </div>
-    <a href="https://fax1015.gumroad.com/" class="button button-shop blur-box"
-      data-popup="Get some freebies while you're at it">Buy my sample
-      packs<i class="fa-solid fa-store"></i></a>
-    <a href="https://soundcloud.com/fax0508/sets/discography" class="button button-discography blur-box"
-      data-popup="Check out all my music releases">Discography<i class="fa-solid fa-music"></i></a>
-  </div>
-
-  <div class="section-right">
-    <div class="menu-links">
-      <div class="upper">
-        <a href="https://soundcloud.com/fax0508" class="blur-box" data-popup="@fax0508"><i
-            class="fa-brands fa-soundcloud"></i></a>
-        <a href="https://www.instagram.com/fax0508/" class="blur-box" data-popup="Fax"><i
-            class="fa-brands fa-instagram"></i></a>
-        <a href="#" class="blur-box" data-popup="fackss" onclick="copyDiscord(event, this)" value="fackss"><i
-            class="fa-brands fa-discord"></i></a>
-      </div>
-      <div class="lower">
-        <a href="https://www.youtube.com/@Fax0508" class="blur-box" data-popup="@Fax0508"><i
-            class="fa-brands fa-youtube"></i></a>
-        <a href="https://open.spotify.com/artist/6QKxVeYozhtLiJNJHMUM3W?si=-vp56oAiTZ6RhdtMt_UuiA" class="blur-box"
-          data-popup="@fax0508"><i class="fa-brands fa-spotify"></i></a>
-        <a href="https://x.com/fax06987054" class="blur-box" data-popup="@fax06987054"><i
-            class="fa-brands fa-twitter"></i></a>
-      </div>
-    </div>
-
-    <div class="faq-section">
-      <button class="faq-back blur-box button">
-        <i class="fa-solid fa-xmark"></i> Close
-      </button>
-      <div class="blur-box">
-        <div class="faq-item">
-          <p class="faq-question">Who are you?</p>
-          <p class="faq-answer">idk im just some guy somewhere making stuff on my laptop</p>
-          <p class="faq-question">What software do you use?</p>
-          <p class="faq-answer">ableton for music, after effects for visuals</p>
-          <p class="faq-question">How can I contact you?</p>
-          <p class="faq-answer">talk to me on discord, im not really active on any other platform</p>
-          <p class="faq-question">Can I use your music in my videos?</p>
-          <p class="faq-answer">i dont mind! make sure to check if they're copyrighted tho, i dont control that (most of
-            the time)</p>
-          <p class="faq-question">What is your setup?</p>
-          <p class="faq-answer">lenovo legion 5 slim, any earphone i can get my hands on, also some random logitech
-            wireless mouse i bought. thats about it i think</p>
-        </div>
-      </div>
-
-    </div>
-  </div>
-
-  <div class="new-releases-notice">
-    <div class="releases-header">
-      <p class="releases-title">LISTEN TO MY ALBUM PWEASE</p>
-      <button class="releases-close" onclick="closeReleases()"><i class="fa-solid fa-xmark"></i></button>
-    </div>
-    <div class="releases-container">
-      <!-- Content populated by script.js -->
-    </div>
-  </div>
-
-  <button class="floating-arrow-btn" id="layoutToggleBtn">
-    <i class="fa-solid fa-arrow-left"></i>
-  </button>
-
-  <div class="conventional-layout" id="conventionalLayout">
-    <div class="conventional-background">
-      <div id="blob1"></div>
-      <div id="blob2"></div>
-      <div id="blob3"></div>
-      <div id="noiseLayer"></div>
-      <div class="noise-overlay-css"></div>
-    </div>
-    <div class="conventional-scroll-wrapper">
-      <div class="conventional-container">
-        <header class="conventional-header">
-          <div class="header-content simple-box no-hover">
-            <div class="header-info">
-              <h1>Random Stuff</h1>
-              <p>just putting anything i feel like in here</p>
-            </div>
-          </div>
-        </header>
-
-        <div class="grid">
-          <div class="item item-0 simple-box no-padding no-hover">
-            <iframe id="latest-video-embed"
-              src="https://www.youtube-nocookie.com/embed/videoseries?list=UUZETRrcxUZkZZ1J4O1ZWbTw" width="100%"
-              height="100%" frameborder="0"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowfullscreen loading="lazy"></iframe>
-          </div>
-          <div class="item item-1 simple-box no-padding">
-            <a href="https://soundcloud.com/fax0508/sets/discography?si=2567cdff22714f49a4e4eabd3a8b4425&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing"
-              target="_blank" class="soundcloud-card">
-              <span class="sc-text">Full Discography<br>on SoundCloud</span>
-              <i class="fa-brands fa-soundcloud sc-icon"></i>
-            </a>
-          </div>
-          <div class="item item-2 simple-box no-hover">
-            <div class="update-stamp">
-              <div class="status-indicator">
-                <span class="status-dot"></span>
-                <span class="status-dot"></span>
-                <span class="status-dot"></span>
-              </div>
-              <div class="date-info">
-                <span class="label">LAST WEBSITE UPDATE</span>
-                <span class="date-val" id="last-update-date">--.--.--</span>
-              </div>
-            </div>
-          </div>
-          <div class="item item-3 simple-box no-padding no-hover"><iframe data-testid="embed-iframe"
-              style="border-radius:12px"
-              src="https://open.spotify.com/embed/artist/6QKxVeYozhtLiJNJHMUM3W?utm_source=generator&theme=0"
-              width="100%" height="100%" frameBorder="0" allowfullscreen=""
-              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-              loading="lazy"></iframe>
-          </div>
-          <div class="item item-4 simple-box">
-            <!-- Content populated by script.js -->
-          </div>
-          <div class="item item-5 simple-box no-padding" id="gumroad-container">
-            <!-- Content populated by script.js -->
-          </div>
-          <div class="item item-6 simple-box no-hover no-padding">
-            <div class="visitor-counter">
-              <canvas id="canvas" class="organic-particles"></canvas>
-              <div class="visitor-info">
-                <span class="label">VISITORS TODAY</span>
-                <span class="count-val">0<span class="approx"> (idk probably)</span></span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <svg viewBox='0 0 500 500' preserveAspectRatio='none' xmlns='http://www.w3.org/2000/svg' style='display: none;'>
-      <filter id='noiseFilter'>
-        <feTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='2' stitchTiles='stitch' />
-      </filter>
-    </svg>
-  </div>
-
-  <footer>
-    <div class="footer-links">
-      <a href="https://osu.ppy.sh/users/11076738"><svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="17"
-          height="17" viewBox="0 0 50 50">
-          <path
-            d="M 25 3 C 12.85 3 3 12.85 3 25 C 3 37.15 12.85 47 25 47 C 37.15 47 47 37.15 47 25 C 47 12.85 37.15 3 25 3 z M 38 18 L 40 18 L 40 26 L 38 26 L 38 18 z M 14.048828 20.898438 C 14.523828 20.898438 14.995078 20.968719 15.455078 21.136719 C 16.701078 21.591719 17.454875 22.528516 17.796875 23.853516 C 17.936875 24.396516 17.994047 24.950641 17.998047 25.556641 C 17.988047 26.368641 17.875859 27.204516 17.505859 27.978516 C 16.940859 29.161516 16.01125 29.820578 14.78125 30.017578 C 14.50125 30.063578 14.222359 30.087891 13.943359 30.087891 C 13.484359 30.087891 13.028078 30.022094 12.580078 29.871094 C 11.402078 29.474094 10.664438 28.608531 10.273438 27.394531 C 10.019438 26.604531 9.9594844 25.791844 10.021484 24.964844 C 10.082484 24.155844 10.271641 23.3835 10.681641 22.6875 C 11.270641 21.6865 12.138375 21.129891 13.234375 20.962891 C 13.506375 20.921891 13.777828 20.898437 14.048828 20.898438 z M 23.263672 20.90625 C 23.311672 20.90625 23.359203 20.90525 23.408203 20.90625 C 24.174203 20.92025 24.914719 21.08175 25.636719 21.34375 C 25.684719 21.36075 25.731656 21.369172 25.722656 21.451172 C 25.658656 22.018172 25.52025 22.562172 25.28125 23.076172 C 25.27625 23.086172 25.269531 23.095703 25.269531 23.095703 C 24.905531 22.985703 24.559125 22.862297 24.203125 22.779297 C 23.960125 22.723297 23.71475 22.689453 23.46875 22.689453 C 23.26175 22.689453 23.055609 22.712625 22.849609 22.765625 C 22.612609 22.827625 22.399594 22.935172 22.308594 23.201172 C 22.187594 23.553172 22.304859 23.909688 22.630859 24.054688 C 22.986859 24.213687 23.360562 24.325984 23.726562 24.458984 C 24.047563 24.575984 24.377453 24.674453 24.689453 24.814453 C 25.518453 25.186453 25.930234 25.872547 25.990234 26.810547 C 26.041234 27.598547 25.862562 28.307344 25.351562 28.902344 C 24.908562 29.416344 24.344703 29.716391 23.720703 29.900391 C 23.262703 30.035391 22.796125 30.082031 22.328125 30.082031 C 22.101125 30.082031 21.875438 30.071687 21.648438 30.054688 C 21.046437 30.010687 20.466391 29.857625 19.900391 29.640625 C 19.837391 29.616625 19.815266 29.587625 19.822266 29.515625 C 19.882266 28.935625 20.028906 28.381609 20.253906 27.849609 C 20.260906 27.831609 20.269203 27.815156 20.283203 27.785156 C 20.325203 27.801156 20.36625 27.814078 20.40625 27.830078 C 20.99625 28.065078 21.599516 28.220703 22.228516 28.220703 C 22.290516 28.220703 22.352062 28.218844 22.414062 28.214844 C 22.734063 28.198844 23.046984 28.147422 23.333984 27.982422 C 23.717984 27.761422 23.861719 27.434531 23.761719 27.019531 C 23.722719 26.859531 23.647813 26.721391 23.507812 26.650391 C 23.278813 26.534391 23.045687 26.421891 22.804688 26.337891 C 22.370687 26.184891 21.926188 26.06125 21.492188 25.90625 C 21.171187 25.79125 20.884047 25.604047 20.623047 25.373047 C 20.258047 25.050047 20.085391 24.624625 20.025391 24.140625 C 19.957391 23.593625 19.985219 23.054016 20.199219 22.541016 C 20.485219 21.854016 21.003391 21.434781 21.650391 21.175781 C 22.170391 20.966781 22.713672 20.90625 23.263672 20.90625 z M 29.070312 21.007812 C 29.437313 21.007812 29.805781 21.040375 30.175781 21.109375 L 30.175781 21.267578 C 30.176781 22.859578 30.170594 24.450969 30.183594 26.042969 C 30.186594 26.363969 30.236641 26.690906 30.306641 27.003906 C 30.447641 27.634906 30.835828 27.986312 31.423828 28.070312 C 31.580828 28.092312 31.738531 28.103516 31.894531 28.103516 C 32.159531 28.103516 32.422547 28.073578 32.685547 28.017578 C 32.780547 27.997578 32.810547 27.958609 32.810547 27.849609 C 32.807547 25.654609 32.808594 23.460625 32.808594 21.265625 L 32.808594 21.109375 C 33.173594 21.040375 33.534484 21.007812 33.896484 21.007812 C 34.261484 21.007812 34.627094 21.041375 34.996094 21.109375 L 34.996094 21.236328 C 34.996094 23.963328 34.995047 26.690969 34.998047 29.417969 C 34.998047 29.514969 34.972625 29.550125 34.890625 29.578125 C 33.934625 29.898125 32.962703 30.082031 31.970703 30.082031 C 31.778703 30.082031 31.586578 30.0765 31.392578 30.0625 C 30.877578 30.0245 30.361094 29.973344 29.871094 29.777344 C 28.944094 29.407344 28.421156 28.647578 28.160156 27.642578 C 28.006156 27.050578 27.96975 26.442078 27.96875 25.830078 C 27.96575 24.293078 27.96875 22.75575 27.96875 21.21875 C 27.96875 21.18475 27.970656 21.150375 27.972656 21.109375 C 28.339656 21.041375 28.705312 21.007812 29.070312 21.007812 z M 13.972656 22.787109 C 13.914656 22.787109 13.856828 22.789922 13.798828 22.794922 C 13.297828 22.833922 12.904734 23.075594 12.677734 23.558594 C 12.573734 23.780594 12.490547 24.019766 12.435547 24.259766 C 12.284547 24.920766 12.287609 25.592672 12.349609 26.263672 C 12.386609 26.669672 12.472437 27.064594 12.648438 27.433594 C 12.814438 27.780594 13.057109 28.039156 13.412109 28.160156 C 13.606109 28.226156 13.801094 28.259766 13.996094 28.259766 C 14.199094 28.259766 14.401516 28.223391 14.603516 28.150391 C 15.060516 27.985391 15.307891 27.61225 15.462891 27.15625 C 15.642891 26.62625 15.681453 26.073266 15.689453 25.447266 C 15.683453 25.320266 15.678109 25.125641 15.662109 24.931641 C 15.625109 24.469641 15.547656 24.017656 15.347656 23.597656 C 15.146656 23.175656 14.828719 22.906219 14.386719 22.824219 C 14.250719 22.800219 14.110656 22.787109 13.972656 22.787109 z M 38 28 L 40 28 L 40 30 L 38 30 L 38 28 z">
-          </path>
-        </svg></a>
-      <a href="mailto:isuc.ikr@gmail.com"><i class="fa-solid fa-envelope"></i></a>
-      <a href="#"><i class="fa-solid fa-circle-question"></i></a>
-    </div>
-    <p>© 2025 - Designed by Fax</p>
-  </footer>
-
-  <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
-    <defs>
-      <filter id="fisheye-chroma" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
-
-        <feDisplacementMap in="SourceGraphic" in2="radialMask" scale="60" xChannelSelector="R" yChannelSelector="G"
-          result="fisheyeDisp"></feDisplacementMap>
-
-        <feGaussianBlur in="fisheyeDisp" stdDeviation="0.5" result="zoomed"></feGaussianBlur>
-
-        <feColorMatrix in="zoomed" type="matrix" values="1 0 0 0 0
-                0 0 0 0 0
-                0 0 0 0 0
-                0 0 0 1 0" result="red"></feColorMatrix>
-        <feOffset in="red" dx="2" dy="0" result="redShift"></feOffset>
-
-        <feColorMatrix in="zoomed" type="matrix" values="0 0 0 0 0
-                0 1 0 0 0
-                0 0 0 0 0
-                0 0 0 1 0" result="green"></feColorMatrix>
-
-        <feColorMatrix in="zoomed" type="matrix" values="0 0 0 0 0
-                0 0 0 0 0
-                0 0 1 0 0
-                0 0 0 1 0" result="blue"></feColorMatrix>
-        <feOffset in="blue" dx="-2" dy="0" result="blueShift"></feOffset>
-
-        <feBlend in="redShift" in2="green" mode="screen" result="rg"></feBlend>
-        <feBlend in="rg" in2="blueShift" mode="screen" result="final"></feBlend>
-      </filter>
-    </defs>
+  <!-- Inline SVG Icon Sprite -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" aria-hidden="true">
+    <symbol id="icon-store" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M4 3h16l1.5 5.2A3.5 3.5 0 0 1 18.13 12c-1.15 0-2.16-.56-2.79-1.42a3.47 3.47 0 0 1-5.68 0A3.47 3.47 0 0 1 6.87 12a3.5 3.5 0 0 1-3.37-3.8L4 3Zm1 11h14v6a1 1 0 0 1-1 1h-4v-5h-4v5H6a1 1 0 0 1-1-1v-6Z"/>
+    </symbol>
+    <symbol id="icon-music" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6Z"/>
+    </symbol>
+    <symbol id="icon-soundcloud" viewBox="0 0 640 512">
+      <path fill="currentColor" d="M111.4 256.3l5.8 65-5.8 68.3c-.3 2.5-2.2 4.4-4.4 4.4s-4.2-1.9-4.2-4.4l-5.6-68.3 5.6-65c0-2.2 1.9-4.2 4.2-4.2 2.2 0 4.1 2 4.4 4.2zm21.4-45.6c-2.8 0-4.7 2.2-5 5l-5 105.6 5 68.3c.3 2.8 2.2 5 5 5 2.5 0 4.7-2.2 4.7-5l5.8-68.3-5.8-105.6c0-2.8-2.2-5-4.7-5zm25.5-24.1c-3.1 0-5.3 2.2-5.6 5.3l-4.4 130 4.4 67.8c.3 3.1 2.5 5.3 5.6 5.3 2.8 0 5.3-2.2 5.3-5.3l5.3-67.8-5.3-130c0-3.1-2.5-5.3-5.3-5.3zM7.2 283.2c-1.4 0-2.2 1.1-2.5 2.5L0 321.3l4.7 35c.3 1.4 1.1 2.5 2.5 2.5s2.2-1.1 2.5-2.5l5.6-35-5.6-35.6c-.3-1.4-1.1-2.5-2.5-2.5zm23.6-21.9c-1.4 0-2.5 1.1-2.5 2.5l-6.4 57.5 6.4 56.1c0 1.7 1.1 2.8 2.5 2.8s2.5-1.1 2.8-2.5l7.2-56.4-7.2-57.5c-.3-1.4-1.4-2.5-2.8-2.5zm25.3-11.4c-1.7 0-3.1 1.4-3.3 3.3L47 321.3l5.8 65.8c.3 1.7 1.7 3.1 3.3 3.1 1.7 0 3.1-1.4 3.1-3.1l6.9-65.8-6.9-68.1c0-1.9-1.4-3.3-3.1-3.3zm25.3-2.2c-1.9 0-3.6 1.4-3.6 3.6l-5.8 70 5.8 67.8c0 2.2 1.7 3.6 3.6 3.6s3.6-1.4 3.9-3.6l6.4-67.8-6.4-70c-.3-2.2-2-3.6-3.9-3.6zm241.4-110.9c-1.1-.8-2.8-1.4-4.2-1.4-2.2 0-4.2.8-5.6 1.9-1.9 1.7-3.1 4.2-3.3 6.7v.8l-3.3 176.7 1.7 32.5 1.7 31.7c.3 4.7 4.2 8.6 8.9 8.6s8.6-3.9 8.6-8.6l3.9-64.2-3.9-177.5c-.4-3-2-5.8-4.5-7.2zm-26.7 15.3c-1.4-.8-2.8-1.4-4.4-1.4s-3.1.6-4.4 1.4c-2.2 1.4-3.6 3.9-3.6 6.7l-.3 1.7-2.8 160.8s0 .3 3.1 65.6v.3c0 1.7.6 3.3 1.7 4.7 1.7 1.9 3.9 3.1 6.4 3.1 2.2 0 4.2-1.1 5.6-2.5 1.7-1.4 2.5-3.3 2.5-5.6l.3-6.7 3.1-58.6-3.3-162.8c-.3-2.8-1.7-5.3-3.9-6.7zm-111.4 22.5c-3.1 0-5.8 2.8-5.8 6.1l-4.4 140.6 4.4 67.2c.3 3.3 2.8 5.8 5.8 5.8 3.3 0 5.8-2.5 6.1-5.8l5-67.2-5-140.6c-.2-3.3-2.7-6.1-6.1-6.1zm376.7 62.8c-10.8 0-21.1 2.2-30.6 6.1-6.4-70.8-65.8-126.4-138.3-126.4-17.8 0-35 3.3-50.3 9.4-6.1 2.2-7.8 4.4-7.8 9.2v249.7c0 5 3.9 8.6 8.6 9.2h218.3c43.3 0 78.6-35 78.6-78.3.1-43.6-35.2-78.9-78.5-78.9zm-296.7-60.3c-4.2 0-7.5 3.3-7.8 7.8l-3.3 136.7 3.3 65.6c.3 4.2 3.6 7.5 7.8 7.5 4.2 0 7.5-3.3 7.5-7.5l3.9-65.6-3.9-136.7c-.3-4.5-3.3-7.8-7.5-7.8zm-53.6-7.8c-3.3 0-6.4 3.1-6.4 6.7l-3.9 145.3 3.9 66.9c.3 3.6 3.1 6.4 6.4 6.4 3.6 0 6.4-2.8 6.7-6.4l4.4-66.9-4.4-145.3c-.3-3.6-3.1-6.7-6.7-6.7zm26.7 3.4c-3.9 0-6.9 3.1-6.9 6.9L227 321.3l3.9 66.4c.3 3.9 3.1 6.9 6.9 6.9s6.9-3.1 6.9-6.9l4.2-66.4-4.2-141.7c0-3.9-3-6.9-6.9-6.9z"/>
+    </symbol>
+    <symbol id="icon-instagram" viewBox="0 0 448 512">
+      <path fill="currentColor" d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/>
+    </symbol>
+    <symbol id="icon-discord" viewBox="0 0 640 512">
+      <path fill="currentColor" d="M524.531 69.836a1.5 1.5 0 0 0-.764-.7A485.065 485.065 0 0 0 404.081 32.03a1.816 1.816 0 0 0-1.923.91 337.461 337.461 0 0 0-14.9 30.6 447.848 447.848 0 0 0-134.426 0 309.541 309.541 0 0 0-15.135-30.6 1.89 1.89 0 0 0-1.924-.91A483.689 483.689 0 0 0 116.085 69.137a1.712 1.712 0 0 0-.788.676C39.068 183.651 18.186 294.69 28.43 404.354a2.016 2.016 0 0 0 .765 1.375 487.666 487.666 0 0 0 146.825 74.189 1.9 1.9 0 0 0 2.063-.676A348.2 348.2 0 0 0 208.12 430.4a1.86 1.86 0 0 0-1.019-2.588 321.173 321.173 0 0 1-45.868-21.853 1.885 1.885 0 0 1-.185-3.126 251.047 251.047 0 0 0 9.109-7.137 1.819 1.819 0 0 1 1.9-.256c96.229 43.917 200.41 43.917 295.5 0a1.812 1.812 0 0 1 1.924.233 234.533 234.533 0 0 0 9.132 7.16 1.884 1.884 0 0 1-.162 3.126 301.407 301.407 0 0 1-45.89 21.83 1.875 1.875 0 0 0-1 2.611 391.055 391.055 0 0 0 30.014 48.815 1.864 1.864 0 0 0 2.063.7A486.048 486.048 0 0 0 610.7 405.729a1.882 1.882 0 0 0 .765-1.352c12.264-126.783-20.532-236.912-86.934-334.541ZM222.491 337.58c-28.972 0-52.844-26.587-52.844-59.239s23.409-59.241 52.844-59.241c29.665 0 53.306 26.82 52.843 59.239 0 32.654-23.41 59.241-52.843 59.241Zm195.38 0c-28.971 0-52.843-26.587-52.843-59.239s23.409-59.241 52.843-59.241c29.667 0 53.307 26.82 52.844 59.239 0 32.654-23.177 59.241-52.844 59.241Z"/>
+    </symbol>
+    <symbol id="icon-youtube" viewBox="0 0 576 512">
+      <path fill="currentColor" d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"/>
+    </symbol>
+    <symbol id="icon-spotify" viewBox="0 0 496 512">
+      <path fill="currentColor" d="M248 8C111.1 8 0 119.1 0 256s111.1 248 248 248 248-111.1 248-248S384.9 8 248 8zm100.7 364.9c-4.2 0-6.8-1.3-10.7-3.6-62.4-37.6-135-39.2-206.7-24.5-3.9 1-9 2.6-11.9 2.6-9.7 0-15.8-7.7-15.8-15.8 0-10.3 6.1-15.2 13.6-16.8 81.9-18.1 165.6-16.5 237 26.2 6.1 3.9 9.7 7.4 9.7 16.5s-7.1 15.4-15.2 15.4zm26.9-65.6c-5.2 0-8.7-2.3-12.3-4.2-62.5-37-155.7-51.9-238.6-29.4-4.8 1.3-7.4 2.6-11.9 2.6-10.7 0-19.4-8.7-19.4-19.4s5.2-17.8 15.5-20.7c27.8-7.8 56.2-13.6 97.8-13.6 64.9 0 127.6 16.1 177 45.5 8.1 4.8 11.3 11 11.3 19.7-.1 10.8-8.5 19.5-19.4 19.5zm31-76.2c-5.2 0-8.4-1.3-12.9-3.9-71.2-42.5-198.5-52.7-280.9-29.7-3.6 1-8.1 2.6-12.9 2.6-13.2 0-23.3-10.3-23.3-23.6 0-13.6 8.4-21.3 17.4-23.9 35.2-10.3 74.6-15.2 117.5-15.2 73 0 149.5 15.2 205.4 47.8 7.8 4.5 12.9 10.7 12.9 22.6 0 13.6-11 23.3-23.2 23.3z"/>
+    </symbol>
+    <symbol id="icon-twitter" viewBox="0 0 512 512">
+      <path fill="currentColor" d="M459.37 151.716c.325 4.548.325 9.097.325 13.645 0 138.72-105.583 298.558-298.558 298.558-59.452 0-114.68-17.219-161.137-47.106 8.447.974 16.568 1.299 25.34 1.299 49.055 0 94.213-16.568 130.274-44.832-46.132-.975-84.792-31.188-98.112-72.772 6.498.974 12.995 1.624 19.818 1.624 9.421 0 18.843-1.3 27.614-3.573-48.081-9.747-84.143-51.98-84.143-102.985v-1.299c13.969 7.797 30.214 12.67 47.431 13.319-28.264-18.843-46.781-51.005-46.781-87.391 0-19.492 5.197-37.36 14.294-52.954 51.655 63.675 129.3 105.258 216.365 109.807-1.624-7.797-2.599-15.918-2.599-24.04 0-57.828 46.782-104.934 104.934-104.934 30.213 0 57.502 12.67 76.67 33.137 23.715-4.548 46.456-13.32 66.599-25.34-7.798 24.366-24.366 44.833-46.132 57.827 21.117-2.273 41.584-8.122 60.426-16.243-14.292 20.791-32.161 39.308-52.628 54.253z"/>
+    </symbol>
+    <symbol id="icon-xmark" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/>
+    </symbol>
+    <symbol id="icon-arrow-right" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/>
+    </symbol>
+    <symbol id="icon-envelope" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M3 5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H3Zm0 2 9 5.5L21 7v2l-9 5.5L3 9V7Z"/>
+    </symbol>
+    <symbol id="icon-question" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 15.75a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5Zm1.45-4.78c-.55.34-.7.63-.7 1.28v.25h-1.6v-.35c0-1.15.46-1.85 1.32-2.38.68-.42 1.03-.79 1.03-1.42 0-.8-.62-1.35-1.52-1.35-.93 0-1.53.55-1.64 1.45h-1.6c.13-1.76 1.44-2.95 3.28-2.95 1.85 0 3.18 1.13 3.18 2.8 0 1.2-.58 2-1.75 2.67Z"/>
+    </symbol>
+    <symbol id="icon-osu" viewBox="0 0 50 50">
+      <path fill="currentColor" d="M25 3C12.85 3 3 12.85 3 25s9.85 22 22 22 22-9.85 22-22S37.15 3 25 3Zm13 15h2v8h-2v-8Zm-23.95 2.9c.48 0 .95.07 1.41.24 1.24.45 2 1.39 2.34 2.71.14.55.2 1.1.2 1.71-.01.81-.12 1.65-.49 2.42-.57 1.18-1.5 1.84-2.73 2.04-.28.05-.56.07-.84.07-.46 0-.91-.07-1.36-.22-1.18-.4-1.92-1.26-2.31-2.48-.25-.79-.31-1.6-.25-2.43.06-.81.25-1.58.66-2.27.59-1 1.46-1.56 2.55-1.73.27-.04.55-.06.82-.06Zm9.21.01c.05 0 .1 0 .15 0 .77.01 1.51.17 2.23.43.05.02.09.03.08.11-.06.57-.2 1.11-.44 1.63l-.01.02c-.36-.11-.71-.24-1.07-.32-.24-.06-.49-.09-.73-.09-.21 0-.41.02-.62.08-.24.06-.45.17-.54.43-.12.35 0 .71.32.85.36.16.73.28 1.1.41.32.12.65.21.96.35.83.38 1.24 1.06 1.3 2 .05.79-.13 1.5-.64 2.09-.44.52-1.01.82-1.63 1-.46.13-.92.18-1.39.18-.23 0-.45-.01-.68-.03-.6-.04-1.18-.19-1.75-.41-.06-.02-.08-.05-.08-.12.06-.58.21-1.14.43-1.67l.03-.06.12.04c.59.24 1.2.39 1.83.39h.18c.32-.02.63-.07.92-.23.38-.22.53-.55.43-.96-.04-.16-.12-.3-.26-.37-.23-.12-.46-.23-.7-.31-.43-.16-.88-.28-1.31-.44-.32-.11-.61-.3-.87-.53-.37-.32-.54-.75-.6-1.23-.07-.55-.04-1.09.17-1.6.29-.69.81-1.11 1.45-1.37.52-.21 1.07-.27 1.62-.27Zm5.81.1c.37 0 .74.03 1.11.1v4.93c0 .32.05.65.12.96.14.63.53.98 1.12 1.07.16.02.31.03.47.03.27 0 .53-.03.79-.08.1-.02.13-.06.13-.17V21.11c.36-.07.72-.1 1.09-.1.36 0 .73.03 1.1.1v8.31c0 .1-.03.13-.11.16-.95.32-1.93.5-2.92.5-.19 0-.38-.01-.58-.02-.51-.04-1.03-.09-1.52-.28-.93-.37-1.45-1.13-1.71-2.14-.15-.59-.19-1.2-.19-1.81v-4.72c.37-.07.73-.1 1.1-.1Zm-15.1 1.78c-.06 0-.11 0-.17.01-.5.04-.9.28-1.12.76-.1.22-.19.46-.24.7-.15.66-.15 1.33-.09 2 .04.41.12.8.3 1.17.17.35.41.61.76.73.2.07.39.1.59.1.2 0 .4-.04.6-.11.46-.16.71-.54.86-.99.18-.53.22-1.09.23-1.71-.01-.13-.01-.32-.03-.52-.04-.46-.11-.91-.31-1.33-.2-.42-.52-.69-.96-.77-.14-.03-.28-.04-.42-.04ZM38 28h2v2h-2v-2Z"/>
+    </symbol>
   </svg>
 
-  <script src="https://kit.fontawesome.com/3f558c19be.js" crossorigin="anonymous"></script>
+  <div class="parallax" aria-hidden="true">
+    <div class="layer layer-1" data-depth="6"></div>
+    <div class="layer layer-sky" data-depth="10">
+      <span class="shooting-star"></span>
+    </div>
+    <div class="layer layer-2" data-depth="18"></div>
+    <div class="layer layer-3" data-depth="34"></div>
+  </div>
+
+  <div id="cursor" aria-hidden="true"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <main class="page-shell">
+    <section class="section-left" aria-label="About Fax">
+      <!-- Interactive Miniplayer Spotlight Dock (Album / YouTube Video / Buy My Stuff) -->
+      <aside class="spotlight-dock" id="spotlightDock" style="--card-art: url('assets/album-cover.webp');" aria-label="Featured releases and drops">
+        <div class="mini-backdrop" aria-hidden="true">
+          <div class="mini-art-bleed"></div>
+          <div class="mini-art-far"></div>
+          <div class="mini-deck-scrim"></div>
+        </div>
+
+        <div class="spotlight-chrome">
+          <span class="spotlight-heading" id="spotlightHeading">LISTEN TO MY ALBUM PWEASE</span>
+          <div class="spotlight-chrome-right">
+            <div class="spotlight-dots" role="tablist" aria-label="Featured items">
+              <button type="button" class="spotlight-dot is-active" role="tab" aria-selected="true" data-tab="album" aria-label="Latest album"></button>
+              <button type="button" class="spotlight-dot" role="tab" aria-selected="false" data-tab="video" aria-label="YouTube video"></button>
+              <button type="button" class="spotlight-dot" role="tab" aria-selected="false" data-tab="drop" aria-label="Buy my stuff"></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="spotlight-body" id="spotlightBody">
+          <div class="spotlight-slide">
+            <div class="spotlight-deck-row">
+              <div class="mini-art">
+                <span class="mini-art-halo" aria-hidden="true"></span>
+                <span class="mini-art-tile">
+                  <img src="assets/album-cover.webp" alt="take me where the wind blows" width="128" height="128" decoding="async" />
+                </span>
+              </div>
+              <div class="mini-deck-meta">
+                <p class="mini-deck-title">take me where the wind blows</p>
+              </div>
+              <a href="https://hypeddit.com/nlm090" target="_blank" rel="noopener noreferrer" class="mini-play-btn"
+                aria-label="Listen to take me where the wind blows">
+                <svg class="icon" aria-hidden="true"><use href="#icon-arrow-right" /></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <div class="bio blur-box">
+        <div class="bio-img">
+          <img src="assets/logo.webp" alt="Fax Logo" width="128" height="72" decoding="async" />
+        </div>
+        <div class="bio-text">
+          <p class="header-text">
+            I'm Fax and I've been making primarily electronic music for the past 6-7 years
+            and also make visual art sometimes :) I also dabble in programming (just a little)
+          </p>
+        </div>
+      </div>
+
+      <a href="https://fax1015.gumroad.com/" target="_blank" rel="noopener noreferrer"
+        class="button button-shop blur-box" data-popup="Get some freebies while you're at it">
+        <span>Buy my sample packs</span>
+        <svg class="icon" aria-hidden="true"><use href="#icon-store" /></svg>
+      </a>
+      <a href="https://soundcloud.com/fax0508/sets/discography" target="_blank" rel="noopener noreferrer"
+        class="button button-discography blur-box" data-popup="Check out all my music releases">
+        <span>Discography</span>
+        <svg class="icon" aria-hidden="true"><use href="#icon-music" /></svg>
+      </a>
+    </section>
+
+    <section class="section-right" aria-label="Social links">
+      <nav class="menu-links" aria-label="Social media">
+        <div class="upper">
+          <a href="https://soundcloud.com/fax0508" target="_blank" rel="noopener noreferrer"
+            class="blur-box" data-popup="@fax0508" aria-label="SoundCloud">
+            <svg class="icon icon-brand icon-soundcloud" aria-hidden="true"><use href="#icon-soundcloud" /></svg>
+            <span class="social-label">SoundCloud</span>
+          </a>
+          <a href="https://www.instagram.com/fax0508/" target="_blank" rel="noopener noreferrer"
+            class="blur-box" data-popup="Fax" aria-label="Instagram">
+            <svg class="icon icon-brand icon-instagram" aria-hidden="true"><use href="#icon-instagram" /></svg>
+            <span class="social-label">Instagram</span>
+          </a>
+          <a href="#discord" class="blur-box" id="discordLink" data-popup="fackss" data-discord="fackss"
+            aria-label="Discord fackss">
+            <svg class="icon icon-brand icon-discord" aria-hidden="true"><use href="#icon-discord" /></svg>
+            <span class="social-label">Discord</span>
+          </a>
+        </div>
+        <div class="lower">
+          <a href="https://www.youtube.com/@Fax0508" target="_blank" rel="noopener noreferrer"
+            class="blur-box" data-popup="@Fax0508" aria-label="YouTube">
+            <svg class="icon icon-brand icon-youtube" aria-hidden="true"><use href="#icon-youtube" /></svg>
+            <span class="social-label">YouTube</span>
+          </a>
+          <a href="https://open.spotify.com/artist/6QKxVeYozhtLiJNJHMUM3W?si=-vp56oAiTZ6RhdtMt_UuiA"
+            target="_blank" rel="noopener noreferrer" class="blur-box" data-popup="@fax0508" aria-label="Spotify">
+            <svg class="icon icon-brand icon-spotify" aria-hidden="true"><use href="#icon-spotify" /></svg>
+            <span class="social-label">Spotify</span>
+          </a>
+          <a href="https://x.com/fax06987054" target="_blank" rel="noopener noreferrer"
+            class="blur-box" data-popup="@fax06987054" aria-label="Twitter">
+            <svg class="icon icon-brand icon-twitter" aria-hidden="true"><use href="#icon-twitter" /></svg>
+            <span class="social-label">Twitter</span>
+          </a>
+        </div>
+      </nav>
+
+      <div class="faq-section" id="faqSection" role="dialog" aria-modal="true" aria-label="FAQ" aria-hidden="true">
+        <div class="faq-sheet">
+          <div class="faq-header-row">
+            <span class="faq-mobile-title">FAQ</span>
+            <button type="button" class="faq-back blur-box button" id="faqCloseBtn" aria-label="Close FAQ">
+              <svg class="icon" aria-hidden="true"><use href="#icon-xmark" /></svg>
+              <span>Close</span>
+            </button>
+          </div>
+          <div class="blur-box faq-card">
+            <div class="faq-item">
+              <p class="faq-question">Who are you?</p>
+              <p class="faq-answer">idk im just some guy somewhere making stuff on my laptop</p>
+              <p class="faq-question">What software do you use?</p>
+              <p class="faq-answer">ableton for music, after effects for visuals</p>
+              <p class="faq-question">How can I contact you?</p>
+              <p class="faq-answer">talk to me on discord, im not really active on any other platform</p>
+              <p class="faq-question">Can I use your music in my videos?</p>
+              <p class="faq-answer">i dont mind! make sure to check if they're copyrighted tho, i dont control that (most of
+                the time)</p>
+              <p class="faq-question">What is your setup?</p>
+              <p class="faq-answer">lenovo legion 5 slim, kefine klean sv, atk a9 plus nk. thats about it i think, i just use my laptop for everything</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-links">
+        <a href="https://osu.ppy.sh/users/11076738" target="_blank" rel="noopener noreferrer" aria-label="osu! profile">
+          <svg class="icon icon-osu" aria-hidden="true"><use href="#icon-osu" /></svg>
+        </a>
+        <a href="mailto:isuc.ikr@gmail.com" aria-label="Email Fax">
+          <svg class="icon" aria-hidden="true"><use href="#icon-envelope" /></svg>
+        </a>
+        <button type="button" class="footer-icon-btn" id="faqOpenBtn" aria-label="Open FAQ">
+          <svg class="icon" aria-hidden="true"><use href="#icon-question" /></svg>
+        </button>
+      </div>
+      <p>© 2025 - Designed by Fax</p>
+    </footer>
+  </main>
+
+  <!-- Lightweight On-Demand Video Player Modal (only mounts iframe on Play click) -->
+  <div class="video-modal" id="videoModal" role="dialog" aria-modal="true" aria-label="Latest YouTube video" aria-hidden="true">
+    <div class="video-modal-shell">
+      <div class="video-modal-chrome">
+        <span class="video-modal-title" id="videoModalTitle">Latest Video</span>
+        <button type="button" class="mini-chrome-btn mini-chrome-btn--close" id="videoModalClose" aria-label="Close video">
+          <svg class="icon" aria-hidden="true"><use href="#icon-xmark" /></svg>
+        </button>
+      </div>
+      <div class="video-modal-frame" id="videoModalFrame"></div>
+    </div>
+  </div>
 
   <script src="script.js" defer></script>
-
 </body>
 
 </html>
